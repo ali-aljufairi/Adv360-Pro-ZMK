@@ -47,6 +47,16 @@
     combos {
         compatible = "zmk,combos";
 
+#if defined(CONFIG_ZMK_STUDIO)
+        // Unlock Studio without replacing any existing key assignments.
+        combo_studio_unlock {
+            bindings = <&studio_unlock>;
+            key-positions = <46 59>;
+            timeout-ms = <50>;
+            layers = <0>;
+        };
+#endif
+
         combo {
             bindings = <&kp K_SCREENSAVER>;
             key-positions = <61>;
