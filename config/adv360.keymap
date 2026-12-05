@@ -109,12 +109,14 @@
         windows {
             // Windows overlay: toggle with Macro key (hold bottom-right) + W.
             // Transparent except where macOS and Windows differ.
+            // Windows remaps Caps Lock -> Ctrl and Ctrl -> Hyper, same as on the Mac, so the Ctrl keys
+            // stay as on the Mac and the Cmd thumbs send CAPSLOCK (a firmware LCTRL would become Hyper).
             bindings = <
 &trans                &trans                &trans                &trans                &trans                &trans                &kp LG(LS(S))         &trans                &trans                &trans                &trans                &trans                &trans                &trans
 &trans                &trans                &tpf LC(LS(W)) W      &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans
-&trans                &trans                &trans                &trans                &trans                &trans                &kp LG(SPACE)         &trans                &trans                &kp RGUI              &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans
-&trans                &trans                &trans                &tpf LS(LC(LA(C))) C  &trans                &trans                &kp LGUI              &trans                &trans                &trans                &trans                &trans                &trans                &trans
-&trans                &trans                &trans                &trans                &trans                &trans                &trans                &kp LCTRL             &kp LCTRL             &trans                &trans                &trans                &trans                &trans                &trans                &trans
+&trans                &trans                &trans                &trans                &trans                &trans                &kp LG(SPACE)         &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans
+&trans                &trans                &trans                &tpf LS(LC(LA(C))) C  &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans                &trans
+&trans                &trans                &trans                &trans                &trans                &trans                &trans                &kp CAPSLOCK          &kp CAPSLOCK          &trans                &trans                &trans                &trans                &trans                &trans                &trans
             >;
         };
     };
